@@ -1,111 +1,148 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Dracoimago</title>
-<meta name="description" content="Dracoimago: app semplici, fatte con cura in Italia.">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐉</text></svg>">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dracoimago – Piccole app, fatte con cura</title>
+<meta name="description" content="Dracoimago è una piccola casa di produzione digitale: app semplici per la vita di tutti i giorni.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --sfondo: #E6EBE7;
-    --inchiostro: #1D2B29;
-    --tenue: #56635F;
-    --verderame: #2F6F62;
-    --bronzo: #8A5F2A;
-    --linea: #C5CFC9;
-    color-scheme: light dark;
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --sfondo: #132020;
-      --inchiostro: #E2E9E5;
-      --tenue: #9FADA8;
-      --verderame: #78B8A7;
-      --bronzo: #D2A464;
-      --linea: #2C3D3B;
-    }
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    background: var(--sfondo);
-    color: var(--inchiostro);
-    font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
-    font-size: 1.125rem;
-    line-height: 1.65;
-  }
-  main {
-    max-width: 38rem;
-    margin: 0 auto;
-    padding: clamp(3rem, 12vh, 7rem) 1.5rem 3rem;
-  }
-  h1 {
-    font-family: "Cormorant Garamond", Garamond, Georgia, serif;
-    font-weight: 500;
-    font-size: clamp(3.4rem, 13vw, 6.5rem);
-    line-height: 0.95;
-    letter-spacing: -0.01em;
-    margin: 0;
-    color: var(--verderame);
-  }
-  .etimo {
-    font-family: "Cormorant Garamond", Garamond, Georgia, serif;
-    font-style: italic;
-    font-size: 1.35rem;
-    color: var(--bronzo);
-    margin: 0.6rem 0 2.5rem;
-  }
-  h2 {
-    font-size: 1.05rem;
-    font-weight: 600;
-    margin: 3rem 0 0.75rem;
-    padding-top: 1.25rem;
-    border-top: 1px solid var(--linea);
-  }
-  p { margin: 0 0 1rem; }
-  .app { margin: 0 0 1.25rem; }
-  .app strong { font-weight: 600; }
-  .app span { display: block; color: var(--tenue); }
-  a { color: var(--verderame); text-underline-offset: 0.18em; }
-  a:focus-visible { outline: 2px solid var(--bronzo); outline-offset: 3px; }
-  footer {
-    max-width: 38rem;
-    margin: 0 auto;
-    padding: 2rem 1.5rem 3rem;
-    color: var(--tenue);
-    font-size: 0.95rem;
-  }
+body{margin:0;background:#F4F2EC}
+a{color:#7A5B2E}a:hover{color:#5C431F}
+.card{transition:transform .15s ease, box-shadow .15s ease}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 24px rgba(34,38,31,.12)}
 </style>
 </head>
 <body>
-<main>
-  <h1>Dracoimago</h1>
-  <p class="etimo">Dal latino: il drago e l’immagine.</p>
+<div style="background: #F4F2EC; color: #22261F; font-family: 'Source Serif 4', Georgia, serif; font-size: 18px; line-height: 1.6">
 
-  <p>Creo app semplici e curate, pensate per aiutare nelle cose di tutti i giorni: i conti di casa, la cena, gli impegni da ricordare.</p>
+<header style="max-width: 1200px; margin: 0 auto; padding: 28px 40px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; border-bottom: 1px solid #DAD6CA">
+<a href="#top" style="font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600; letter-spacing: 0.04em; color: #22261F; text-decoration: none">Dracoimago</a>
+<nav aria-label="Principale" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 16px">
+<a href="#app" style="text-decoration: none">Le app</a>
+<a href="#tester" style="text-decoration: none">Diventa tester</a>
+<a href="#supporto" style="text-decoration: none">Privacy e supporto</a>
+</nav>
+</header>
 
-  <h2>Le app</h2>
-  <div class="app">
-    <strong><a href="https://qanta.eu">Qanta</a></strong>
-    <span>Per tenere sotto controllo le entrate e le uscite del mese.</span>
-  </div>
-  <div class="app">
-    <strong>Il mio I Ching</strong>
-    <span>Per riflettere con l’antico Libro dei Mutamenti: lanci le monete, leggi l’esagramma e annoti i tuoi pensieri. In arrivo.</span>
-  </div>
-  <div class="app">
-    <strong>Stacena</strong>
-    <span>Per decidere cosa cucinare stasera con quello che hai in frigo. In arrivo.</span>
-  </div>
-  <p>Altre app sono in arrivo.</p>
+<div style="max-width: 1280px; margin: 32px auto 0; padding: 0 40px; box-sizing: border-box">
+<img src="foto-home.jpg" alt="Fotografia: sovrapposizione di binari, tralicci e case lungo una ferrovia" style="display: block; width: 100%; aspect-ratio: 21 / 9; object-fit: cover; object-position: center 55%; border-radius: 4px">
+</div>
 
-  <h2>Contatti</h2>
-  <p>Per domande o assistenza scrivi a <a href="mailto:supporto@dracoimago.it">supporto@dracoimago.it</a>.</p>
-</main>
-<footer>© 2026 Dracoimago</footer>
+<section id="top" style="max-width: 1200px; margin: 0 auto; padding: 72px 40px 104px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px 64px; align-items: start">
+<div style="min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; color: #5D6B57">Casa di produzione digitale</p>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 76px; line-height: 1.02; color: #22261F">Piccole app,<br><em style="color: #7A5B2E">fatte con cura.</em></h1>
+</div>
+<div style="min-width: 0; padding-top: 46px; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; color: #444A40">Strumenti semplici per la vita di tutti i giorni: i conti di casa, la cucina, le cose da ritrovare, il tempo da riprendersi, un momento di riflessione. Ogni app nasce da un bisogno reale e cresce un passo alla volta.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 16px">
+<a href="#app" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; background: #22261F; color: #F4F2EC; border-radius: 999px; text-decoration: none; font-size: 16px">Scopri le app</a>
+<a href="#tester" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; border: 1px solid #22261F; color: #22261F; border-radius: 999px; text-decoration: none; font-size: 16px">Prova in anteprima</a>
+</div>
+</div>
+</section>
+
+<section id="app" style="background: #DCE0D5; padding: 96px 40px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-direction: column; gap: 48px">
+<div style="display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: flex-end">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 52px; line-height: 1.1">Le app</h2>
+<p style="margin: 0; max-width: 440px; font-size: 16px; color: #555B50">Una è già in prova, le altre sono in sviluppo o ancora un'idea.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
+
+<a href="https://qanta.eu" class="card" style="text-decoration: none; color: inherit; background: #FBFAF6; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start">
+<img src="icona-qanta.png" alt="" aria-hidden="true" style="width: 64px; height: 64px; border-radius: 14px; display: block; box-shadow: 0 0 0 1px rgba(34,38,31,0.08)">
+<span style="font-size: 13px; padding: 4px 12px; border-radius: 999px; background: #E6EDE2; color: #3E5236">In test</span>
+</div>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600">Qanta</h3>
+<p style="margin: 0; font-size: 16px; color: #444A40; flex-grow: 1">Il flusso di cassa personale, semplice: un solo numero da tenere d'occhio ogni mese.</p>
+</a>
+
+<a href="stacena/" class="card" style="text-decoration: none; color: inherit; background: #FBFAF6; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start">
+<img src="icona-stacena.png" alt="" aria-hidden="true" style="width: 64px; height: 64px; border-radius: 14px; display: block; box-shadow: 0 0 0 1px rgba(34,38,31,0.08)">
+<span style="font-size: 13px; padding: 4px 12px; border-radius: 999px; background: #F1E7D4; color: #6E5226">In sviluppo</span>
+</div>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600">Stacena</h3>
+<p style="margin: 0; font-size: 16px; color: #444A40; flex-grow: 1">Fotografa il frigo e scopri cosa cucinare stasera. Per chi lavora e vuole mangiare bene senza perdere tempo.</p>
+</a>
+
+<a href="iching/" class="card" style="text-decoration: none; color: inherit; background: #FBFAF6; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start">
+<img src="icona-iching.png" alt="" aria-hidden="true" style="width: 64px; height: 64px; border-radius: 14px; display: block; box-shadow: 0 0 0 1px rgba(34,38,31,0.08)">
+<span style="font-size: 13px; padding: 4px 12px; border-radius: 999px; background: #F1E7D4; color: #6E5226">In sviluppo</span>
+</div>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600">Il mio I Ching</h3>
+<p style="margin: 0; font-size: 16px; color: #444A40; flex-grow: 1">L'antico libro oracolare cinese, da consultare con calma e in modo personale.</p>
+</a>
+
+<a href="hidabee/" class="card" style="text-decoration: none; color: inherit; background: #FBFAF6; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start">
+<img src="icona-hidabee.png" alt="" aria-hidden="true" style="width: 64px; height: 64px; border-radius: 14px; display: block; box-shadow: 0 0 0 1px rgba(34,38,31,0.08)">
+<span style="font-size: 13px; padding: 4px 12px; border-radius: 999px; background: #F1E7D4; color: #6E5226">In sviluppo</span>
+</div>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600">Hidabee</h3>
+<p style="margin: 0; font-size: 16px; color: #444A40; flex-grow: 1">Ricorda dove hai messo le cose in casa: gli occhiali estivi, il termometro, tutto ciò che riponi e poi non trovi più.</p>
+</a>
+
+<a href="lullock/" class="card" style="text-decoration: none; color: inherit; background: #FBFAF6; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start">
+<img src="icona-lullock.png" alt="" aria-hidden="true" style="width: 64px; height: 64px; border-radius: 14px; display: block; box-shadow: 0 0 0 1px rgba(34,38,31,0.08)">
+<span style="font-size: 13px; padding: 4px 12px; border-radius: 999px; background: #F1E7D4; color: #6E5226">In sviluppo</span>
+</div>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600">Lullock</h3>
+<p style="margin: 0; font-size: 16px; color: #444A40; flex-grow: 1">Blocca per un po' le app e i siti che ti rubano tempo e sonno, e riprenditi le tue ore.</p>
+</a>
+
+<article style="background: #FBFAF6; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start">
+<div aria-hidden="true" style="width: 64px; height: 64px; border-radius: 14px; background: #DCE0D5; display: flex; align-items: center; justify-content: center">
+<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#3E5236" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"></path><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"></path></svg>
+</div>
+<span style="font-size: 13px; padding: 4px 12px; border-radius: 999px; background: #E4E2DC; color: #4A4840">Idea</span>
+</div>
+<h3 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-size: 32px; font-weight: 600">Toccatempo</h3>
+<p style="margin: 0; font-size: 16px; color: #444A40; flex-grow: 1">Promemoria semplicissimi, pensati per chi non ama la tecnologia.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="tester" style="background: #3E4A3A; color: #F4F2EC; padding: 96px 40px">
+<div style="max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 999 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 52px; line-height: 1.1">Diventa tester</h2>
+<p style="margin: 0; max-width: 540px; color: #DCE0D5">Prova le app prima di tutti, su iPhone o Android, e aiutami a renderle migliori. Scrivimi: ti avviso quando c'è qualcosa da provare.</p>
+</div>
+<div style="flex: 1 1 380px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<a href="mailto:supporto@dracoimago.it?subject=Voglio%20diventare%20tester%20Dracoimago&amp;body=Ciao%2C%20vorrei%20provare%20le%20app%20in%20anteprima.%20Uso%3A%20iPhone%20%2F%20Android" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 28px; border-radius: 999px; background: #D9C9A3; color: #22261F; text-decoration: none; font-size: 16px; font-weight: 600">Scrivimi per diventare tester</a>
+<p style="margin: 0; font-size: 13px; color: #B9C2B3">Si apre una mail già pronta: dimmi solo se usi iPhone o Android. Niente pubblicità.</p>
+</div>
+</div>
+</section>
+
+<section id="supporto" style="max-width: 1200px; margin: 0 auto; padding: 96px 40px">
+<div style="display: flex; flex-direction: column; gap: 32px">
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 52px; line-height: 1.1">Privacy e supporto</h2>
+<p style="margin: 0; max-width: 620px; font-size: 16px; color: #555B50">Per ogni app trovi l'informativa sulla privacy e il modo per chiedere assistenza.</p>
+<div style="border-top: 1px solid #DAD6CA">
+<div style="padding: 20px 0; border-bottom: 1px solid #DAD6CA; display: flex; flex-wrap: wrap; gap: 8px 32px; align-items: baseline"><strong style="font-weight: 600; min-width: 200px">Qanta</strong><span style="font-size: 15px"><a href="https://www.qanta.eu/privacy.html">Privacy</a> · <a href="https://www.qanta.eu/termini.html">Termini</a> · <a href="mailto:info@qanta.eu">Supporto</a></span></div>
+</div>
+<p style="margin: 0; font-size: 15px; color: #555B50">Stacena, Il mio I Ching, Hidabee e Lullock avranno qui la loro informativa e il loro supporto al momento dell'uscita.</p>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #DAD6CA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 32px 40px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #555B50">
+<span style="font-family: 'Cormorant Garamond', serif; font-size: 22px; color: #22261F">Dracoimago</span>
+<span>dracoimago.it · <a href="mailto:supporto@dracoimago.it">Contatti</a></span>
+</div>
+</footer>
+
+</div>
 </body>
 </html>
