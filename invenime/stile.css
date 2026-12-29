@@ -91,3 +91,15 @@ footer nav a { margin-right: 1rem; white-space: nowrap; }
   margin-top: 3rem;
 }
 h3 { font-size: 1.05rem; font-weight: 600; margin: 1.8rem 0 0.5rem; }
+h1 a { color: inherit; text-decoration: none; }
+.testata { display: flex; align-items: center; gap: 1.2rem; margin-bottom: 1.5rem; }
+.testata img { border-radius: 20px; flex: none; }
+.testata .sottotitolo { margin-bottom: 0; }
+.apertura {
+  font-family: "Cormorant Garamond", Garamond, Georgia, serif;
+  font-size: 1.9rem;
+  line-height: 1.2;
+  margin: 0 0 1.5rem;
+}
+.schermate { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.schermate img { display: block; width: 100%; height: auto; border: 1px solid var(--linea); border-radius: 14px; }
