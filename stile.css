@@ -140,3 +140,11 @@ footer > div {
   color: var(--tenue);
 }
 footer .firma { font-family: var(--titoli); font-size: 1.375rem; color: var(--inchiostro); }
+
+/* Fotografie: apertura larga come nella home, e pausa tra due sezioni */
+.foto { max-width: 1280px; margin: 0 auto; padding: 0 var(--margine) 2rem; }
+.foto img { display: block; width: 100%; height: auto; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 4px; }
+.foto figcaption { margin-top: 0.6rem; font-size: 0.875rem; color: var(--tenue); }
+main .foto { margin: 2.5rem 0 0; padding: 0; }
+main .foto img { aspect-ratio: 3 / 2; }
+@media (max-width: 600px) { header .foto img { aspect-ratio: 3 / 2; } }
