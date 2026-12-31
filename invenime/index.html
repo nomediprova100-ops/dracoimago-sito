@@ -5,22 +5,38 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Invenime (Trovami) — Ritrova l'auto parcheggiata</title>
 <meta name="description" content="Un tocco quando parcheggi, un tocco per tornare all'auto. Senza account, senza storico, senza pubblicità.">
-<link rel="icon" href="../icona-invenime.png">
+<link rel="icon" href="/icona-invenime.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stile.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/stile.css">
 </head>
 <body>
-<main>
-  <p class="marchio"><a href="/">Dracoimago</a></p>
-  <div class="testata">
-    <img src="../icona-invenime.png" alt="" width="88" height="88">
+<header>
+<div class="sito">
+  <a class="marchio" href="/"><img src="/icona-dracoimago.svg" alt="" width="52" height="52">Dracoimago</a>
+  <nav aria-label="Principale">
+    <a href="/#app">Le app</a>
+    <a href="/#tester">Diventa tester</a>
+    <a href="/#supporto">Privacy e supporto</a>
+  </nav>
+</div>
+<div class="app"><div>
+  <div class="nome">
+    <img src="/icona-invenime.png" alt="" width="88" height="88">
     <div>
       <h1>Invenime</h1>
       <p class="sottotitolo">in Italia, Trovami</p>
     </div>
   </div>
+  <nav class="pagine" aria-label="Pagine di Invenime">
+    <a href="/invenime/" aria-current="page">Invenime</a>
+    <a href="/invenime/privacy/">Privacy</a>
+    <a href="/invenime/assistenza/">Assistenza</a>
+  </nav>
+</div></div>
+</header>
+<main>
   <p class="lingue"><a href="#it">Italiano</a> <a href="#en">English</a></p>
 
   <section id="it" lang="it">
@@ -71,8 +87,10 @@
   </section>
 </main>
 <footer>
-  <nav><a href="privacy/">Privacy</a><a href="assistenza/">Assistenza</a></nav>
-  <p>© 2026 Dracoimago</p>
+<div>
+  <span class="firma">Dracoimago</span>
+  <span>© 2026 Dracoimago · <a href="mailto:supporto@dracoimago.it">Contatti</a></span>
+</div>
 </footer>
 </body>
 </html>

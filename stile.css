@@ -1,0 +1,142 @@
+/* Stile comune delle pagine delle app su dracoimago.it: stessi colori, caratteri,
+   testata e piè di pagina della home. Ogni app si distingue con la propria icona. */
+:root {
+  --crema: #F4F2EC;
+  --carta: #FBFAF6;
+  --salvia: #DCE0D5;
+  --inchiostro: #22261F;
+  --testo: #444A40;
+  --tenue: #555B50;
+  --bronzo: #7A5B2E;
+  --bronzo-scuro: #5C431F;
+  --linea: #DAD6CA;
+  --titoli: "Cormorant Garamond", Garamond, Georgia, serif;
+  --margine: clamp(1.25rem, 5vw, 2.5rem);
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--crema);
+  color: var(--testo);
+  font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+a { color: var(--bronzo); text-underline-offset: 0.18em; }
+a:hover { color: var(--bronzo-scuro); }
+a:focus-visible { outline: 2px solid var(--bronzo); outline-offset: 3px; }
+
+/* Testata del sito, come nella home */
+.sito {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 1.75rem var(--margine);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  align-items: center;
+}
+.marchio {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.875rem;
+  font-family: var(--titoli);
+  font-size: 1.875rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  color: var(--inchiostro);
+  text-decoration: none;
+}
+.marchio img { display: block; }
+.sito nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; font-size: 1rem; }
+.sito nav a { text-decoration: none; }
+
+/* Fascia con icona, nome e pagine dell'app */
+.app { background: var(--salvia); padding: clamp(2rem, 6vw, 3.5rem) var(--margine); }
+.app > div { max-width: 44rem; margin: 0 auto; }
+.nome { display: flex; align-items: center; gap: 1.4rem; }
+.nome img { flex: none; border-radius: 20px; box-shadow: 0 0 0 1px rgba(34, 38, 31, 0.08); }
+h1 {
+  margin: 0;
+  font-family: var(--titoli);
+  font-weight: 500;
+  font-size: clamp(2.6rem, 9vw, 3.75rem);
+  line-height: 1;
+  color: var(--inchiostro);
+}
+h1 a, h1 a:hover { color: inherit; text-decoration: none; }
+.sottotitolo {
+  margin: 0.4rem 0 0;
+  font-family: var(--titoli);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 1.45rem;
+  line-height: 1.2;
+  color: var(--bronzo-scuro);
+}
+.pagine { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.75rem; font-size: 1rem; }
+.pagine a {
+  padding: 0.35rem 1.1rem;
+  border: 1px solid var(--inchiostro);
+  border-radius: 999px;
+  color: var(--inchiostro);
+  text-decoration: none;
+}
+.pagine a:hover, .pagine a[aria-current] { background: var(--inchiostro); color: var(--crema); }
+
+/* Contenuto */
+main { max-width: calc(44rem + 2 * var(--margine)); margin: 0 auto; padding: 2.75rem var(--margine) 4rem; }
+p { margin: 0 0 1rem; }
+ul, ol { margin: 0 0 1rem; padding-left: 1.4rem; }
+li { margin-bottom: 0.4rem; }
+strong { font-weight: 600; color: var(--inchiostro); }
+h2, h3 { color: var(--inchiostro); overflow-wrap: break-word; }
+h2 {
+  margin: 2.5rem 0 0.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--linea);
+  font-family: var(--titoli);
+  font-weight: 600;
+  font-size: 1.85rem;
+  line-height: 1.15;
+}
+h2.lingua { margin-top: 3rem; font-weight: 500; font-size: clamp(1.9rem, 9vw, 2.5rem); }
+h3 { margin: 1.8rem 0 0.4rem; font-size: 1.125rem; font-weight: 600; }
+.apertura {
+  margin: 0 0 1.5rem;
+  font-family: var(--titoli);
+  font-weight: 500;
+  font-size: 2.1rem;
+  line-height: 1.15;
+  color: var(--inchiostro);
+}
+.lingue { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; font-size: 1rem; }
+.riquadro {
+  margin: 0 0 1rem;
+  padding: 1.25rem 1.5rem;
+  background: var(--carta);
+  border: 1px solid var(--linea);
+  border-radius: 6px;
+}
+.riquadro > :last-child { margin-bottom: 0; }
+.riquadro li:last-child { margin-bottom: 0; }
+.schermate { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; max-width: 34rem; margin: 0 auto; }
+.schermate img { display: block; width: 100%; height: auto; border: 1px solid var(--linea); border-radius: 14px; }
+.aggiornato { margin-top: 2.5rem; color: var(--tenue); font-size: 1rem; }
+
+/* Piè di pagina, come nella home */
+footer { border-top: 1px solid var(--linea); }
+footer > div {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem var(--margine);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  color: var(--tenue);
+}
+footer .firma { font-family: var(--titoli); font-size: 1.375rem; color: var(--inchiostro); }
