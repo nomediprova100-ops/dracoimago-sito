@@ -54,6 +54,18 @@ h2 { font-size: 52px; line-height: 1.1; }
 .griglia p { font-size: 16px; color: #444A40; }
 .numero { font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 500; font-size: 32px; line-height: 1; color: #7A5B2E; }
 
+/* Versioni a confronto e domande frequenti */
+.versioni { padding-top: 96px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 24px; }
+.versioni .griglia { margin-top: 16px; }
+.mesi { display: flex; gap: 6px; }
+.mesi i { flex: 1; height: 14px; border: 1px solid #B9AE97; border-radius: 3px; }
+.mesi .si { background: #7A5B2E; border-color: #7A5B2E; }
+.domande { border-top: 1px solid #B9C0B0; }
+.domande details { border-bottom: 1px solid #B9C0B0; }
+.domande summary { padding: 18px 0; font-weight: 600; cursor: pointer; }
+.domande summary:focus-visible { outline: 2px solid #7A5B2E; outline-offset: 3px; }
+.domande p { max-width: 720px; padding-bottom: 20px; font-size: 16px; color: #444A40; }
+
 /* Privacy e supporto */
 .supporto { padding-top: 96px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 32px; }
 .righe { list-style: none; margin: 0; padding: 0; border-top: 1px solid #DAD6CA; }
@@ -92,5 +104,6 @@ h2 { font-size: 52px; line-height: 1.1; }
   .testo { padding-top: 48px; }
   .testo h2.lingua { font-size: clamp(30px, 9vw, 40px); }
   .passi { padding: 72px 0; }
+  .versioni { padding-top: 72px; padding-bottom: 72px; }
   .supporto { padding-top: 72px; padding-bottom: 72px; }
 }
