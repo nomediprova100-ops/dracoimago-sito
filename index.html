@@ -19,6 +19,7 @@ a{color:#7A5B2E}a:hover{color:#5C431F}
 /* Telefono: stesse misure delle pagine delle app */
 @media (max-width: 760px){
 .foto{padding:0 var(--lati)!important}
+.foto img{aspect-ratio:3/2!important;object-position:center!important}
 #top{padding:48px var(--lati) 72px!important}
 #top>div+div{padding-top:0!important}
 #app,#supporto{padding:72px var(--lati)!important}
@@ -42,7 +43,7 @@ footer>div{padding-left:var(--lati)!important;padding-right:var(--lati)!importan
 </header>
 
 <div class="foto" style="max-width: 1280px; margin: 32px auto 0; padding: 0 40px; box-sizing: border-box">
-<img src="foto-home.jpg" alt="Fotografia: sovrapposizione di binari, tralicci e case lungo una ferrovia" style="display: block; width: 100%; aspect-ratio: 21 / 9; object-fit: cover; object-position: center 55%; border-radius: 4px">
+<picture><source media="(max-width: 760px)" srcset="foto-home-telefono.jpg"><img src="foto-home.jpg" alt="Fotografia: sovrapposizione di binari, tralicci e case lungo una ferrovia" style="display: block; width: 100%; aspect-ratio: 21 / 9; object-fit: cover; object-position: center 55%; border-radius: 4px"></picture>
 </div>
 
 <section id="top" style="max-width: 1200px; margin: 0 auto; padding: 72px 40px 104px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px 64px; align-items: start">
