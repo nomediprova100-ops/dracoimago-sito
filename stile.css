@@ -16,14 +16,14 @@ a:focus-visible { outline: 2px solid #7A5B2E; outline-offset: 3px; }
 h1, h2, h3 { margin: 0; font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; overflow-wrap: break-word; }
 p { margin: 0; }
 
-/* Icona e nome dell'app, sotto la testata di Dracoimago */
-.app, .app a { display: flex; align-items: center; gap: 18px; font-family: "Cormorant Garamond", Georgia, serif; font-size: 48px; font-weight: 500; line-height: 1.1; color: #22261F; text-decoration: none; }
-.app { padding-top: 32px; }
-.app img { display: block; border-radius: 16px; }
+/* Icona, nome e voci dell'app, sotto la testata di Dracoimago */
+.app { padding-top: 32px; display: flex; flex-wrap: wrap; gap: 16px 32px; justify-content: space-between; align-items: center; }
+.marchio { display: flex; align-items: center; gap: 18px; font-family: "Cormorant Garamond", Georgia, serif; font-size: 48px; font-weight: 500; line-height: 1.1; color: #22261F; text-decoration: none; }
+.marchio img { display: block; border-radius: 16px; }
+.app nav { display: flex; flex-wrap: wrap; gap: 6px 28px; font-size: 16px; }
+.app nav a { text-decoration: none; }
+.app nav a[aria-current] { color: #22261F; }
 .app + .schermate { margin-top: 28px; }
-.testo .app { margin: 0 0 32px; padding-top: 0; }
-.testo .app a { gap: 14px; font-size: 34px; }
-.testo .app img { border-radius: 13px; }
 
 /* Schermate dell'app, nello spazio che nella home ha la foto */
 .schermate { margin-top: 32px; }
@@ -92,9 +92,15 @@ h2 { font-size: 52px; line-height: 1.1; }
 .testo .lingue { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 16px; }
 .testo .aggiornato { margin-top: 40px; font-size: 16px; color: #555B50; }
 
+/* Qui le voci dell'app stanno nel menu della testata */
+@media (max-width: 920px) {
+  .app nav { display: none; }
+}
+
 @media (max-width: 760px) {
-  .app { padding-top: 20px; gap: 14px; font-size: min(38px, 10vw); }
-  .app > img { width: 60px; height: 60px; border-radius: 14px; }
+  .app { padding-top: 20px; }
+  .marchio { gap: 14px; font-size: min(38px, 10vw); }
+  .marchio img { width: 60px; height: 60px; border-radius: 14px; }
   .app + .schermate { margin-top: 20px; }
   .schermate > div { aspect-ratio: auto; gap: 16px; padding: 24px 16px 0; }
   .schermate img, .segnaposto { width: calc(50% - 8px); height: auto; flex: none; align-self: flex-start; }
@@ -105,7 +111,7 @@ h2 { font-size: 52px; line-height: 1.1; }
   h1 { font-size: min(76px, calc((100vw - 2 * var(--lati)) / 7.4)); }
   h2 { font-size: min(36px, 10vw); }
   .testo h1 { font-size: 42px; }
-  .testo { padding-top: 48px; }
+  .testo { padding-top: 40px; }
   .testo h2.lingua { font-size: clamp(30px, 9vw, 40px); }
   .passi { padding: 72px 0; }
   .versioni { padding-top: 72px; padding-bottom: 72px; }
