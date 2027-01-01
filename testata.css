@@ -1,0 +1,36 @@
+/* Testata comune a tutto il sito, home compresa.
+   Su schermi stretti il menu si apre con il pulsante "Menu" (vedi menu.js). */
+:root { --lati: clamp(20px, 5vw, 40px); }
+.dentro { box-sizing: border-box; max-width: 1280px; margin: 0 auto; padding-left: var(--lati); padding-right: var(--lati); }
+.testata { position: relative; padding-top: 28px; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; border-bottom: 1px solid #DAD6CA; }
+.nome { display: inline-flex; align-items: center; gap: 14px; font-family: "Cormorant Garamond", serif; font-size: 30px; font-weight: 500; line-height: 1.2; letter-spacing: 0.12em; color: #22261F; text-decoration: none; }
+.nome img { display: block; border-radius: 12px; }
+.testata nav { display: flex; flex-wrap: wrap; gap: 6px 28px; font-size: 16px; }
+.testata nav a { text-decoration: none; }
+.testata nav a[aria-current] { color: #22261F; }
+.tasto-menu { display: none; }
+
+/* Senza JavaScript il pulsante non compare e le voci restano in vista */
+@media (max-width: 920px) and (scripting: enabled) {
+  .testata { flex-wrap: nowrap; padding-top: 12px; padding-bottom: 12px; }
+  .nome { gap: 12px; min-width: 0; font-size: 26px; letter-spacing: 0.1em; }
+  .nome img { width: 40px; height: 40px; border-radius: 10px; }
+  .tasto-menu { display: inline-flex; flex: none; align-items: center; gap: 10px; min-height: 44px; padding: 0 16px; border: 1px solid #22261F; border-radius: 999px; background: none; color: #22261F; font: inherit; font-size: 16px; line-height: 1; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+  .tasto-menu:focus-visible { outline: 2px solid #7A5B2E; outline-offset: 3px; }
+  .tasto-menu i { position: relative; width: 16px; height: 8px; border: solid currentColor; border-width: 1.5px 0; box-sizing: border-box; }
+  .tasto-menu[aria-expanded="true"] i { border-color: transparent; }
+  .tasto-menu[aria-expanded="true"] i::before, .tasto-menu[aria-expanded="true"] i::after { content: ""; position: absolute; left: 0; top: 1.75px; width: 16px; height: 1.5px; background: #22261F; transform: rotate(45deg); }
+  .tasto-menu[aria-expanded="true"] i::after { transform: rotate(-45deg); }
+  .testata nav { display: none; }
+  .testata nav.aperto { position: absolute; z-index: 10; top: 100%; left: 0; right: 0; display: block; padding: 4px var(--lati) 12px; background: #F4F2EC; border-bottom: 1px solid #DAD6CA; box-shadow: 0 16px 24px rgba(34, 38, 31, .10); }
+  .testata nav.aperto a { display: flex; align-items: center; min-height: 52px; font-size: 18px; }
+  .testata nav.aperto a + a { border-top: 1px solid #DAD6CA; }
+}
+@media (max-width: 400px) and (scripting: enabled) {
+  .testata { gap: 12px; }
+  .nome { gap: 10px; font-size: 24px; letter-spacing: 0.05em; white-space: nowrap; }
+  .tasto-menu { gap: 8px; padding: 0 13px; }
+}
+@media (max-width: 340px) and (scripting: enabled) {
+  .nome { font-size: 21px; letter-spacing: 0.02em; }
+}
