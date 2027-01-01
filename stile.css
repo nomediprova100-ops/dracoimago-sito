@@ -1,0 +1,113 @@
+/* Pagine delle app su dracoimago.it: stessa impostazione della home, con il nome
+   dell'app al posto di "Dracoimago" e le sue schermate al posto della foto. */
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+body {
+  margin: 0;
+  background: #F4F2EC;
+  color: #22261F;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+a { color: #7A5B2E; }
+a:hover { color: #5C431F; }
+a:focus-visible { outline: 2px solid #7A5B2E; outline-offset: 3px; }
+h1, h2, h3 { margin: 0; font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; overflow-wrap: break-word; }
+p { margin: 0; }
+
+/* Icona e nome dell'app, sotto la testata di Dracoimago */
+.app, .app a { display: flex; align-items: center; gap: 18px; font-family: "Cormorant Garamond", Georgia, serif; font-size: 48px; font-weight: 500; line-height: 1.1; color: #22261F; text-decoration: none; }
+.app { padding-top: 32px; }
+.app img { display: block; border-radius: 16px; }
+.app + .schermate { margin-top: 28px; }
+.testo .app { margin: 0 0 32px; padding-top: 0; }
+.testo .app a { gap: 14px; font-size: 34px; }
+.testo .app img { border-radius: 13px; }
+
+/* Schermate dell'app, nello spazio che nella home ha la foto */
+.schermate { margin-top: 32px; }
+.schermate > div { aspect-ratio: 21 / 9; overflow: hidden; border-radius: 4px; background: #DCE0D5; display: flex; justify-content: center; gap: 7%; padding: 36px 24px 0; }
+.schermate img { display: block; height: 100%; width: auto; }
+.segnaposto { height: 100%; aspect-ratio: 600 / 1070; border: 2px dashed #8A937F; border-bottom: 0; border-radius: 28px 28px 0 0; display: flex; align-items: center; justify-content: center; text-align: center; padding: 16px; font-size: 15px; color: #555B50; }
+
+/* Apertura */
+.apertura { padding-top: 72px; padding-bottom: 104px; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap: 32px 64px; align-items: start; }
+.apertura > div { min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.apertura > div + div { gap: 24px; padding-top: 46px; color: #444A40; }
+.occhiello { font-size: 14px; letter-spacing: 0.18em; text-transform: uppercase; color: #5D6B57; }
+h1 { font-size: 76px; line-height: 1.02; }
+h1 em { color: #7A5B2E; }
+.nota { font-size: 16px; color: #5D6B57; }
+.pulsanti { display: flex; flex-wrap: wrap; gap: 16px; }
+.pulsanti a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 28px; border: 1px solid #22261F; border-radius: 999px; color: #22261F; text-decoration: none; font-size: 16px; }
+.pulsanti a:first-child { background: #22261F; color: #F4F2EC; }
+
+/* Come funziona */
+.passi { background: #DCE0D5; padding: 96px 0; }
+.passi .dentro { display: flex; flex-direction: column; gap: 48px; }
+h2 { font-size: 52px; line-height: 1.1; }
+.griglia { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 24px; }
+.griglia article { background: #FBFAF6; border-radius: 6px; padding: 28px; display: flex; flex-direction: column; gap: 16px; }
+.griglia h3 { font-size: 32px; font-weight: 600; line-height: 1.2; }
+.griglia p { font-size: 16px; color: #444A40; }
+.numero { font-family: "Cormorant Garamond", serif; font-style: italic; font-weight: 500; font-size: 32px; line-height: 1; color: #7A5B2E; }
+
+/* Versioni a confronto e domande frequenti */
+.versioni { padding-top: 96px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 24px; }
+.versioni .griglia { margin-top: 16px; }
+.mesi { display: flex; gap: 6px; }
+.mesi i { flex: 1; height: 14px; border: 1px solid #B9AE97; border-radius: 3px; }
+.mesi .si { background: #7A5B2E; border-color: #7A5B2E; }
+.domande { border-top: 1px solid #B9C0B0; }
+.domande details { border-bottom: 1px solid #B9C0B0; }
+.domande summary { padding: 18px 0; font-weight: 600; cursor: pointer; }
+.domande summary:focus-visible { outline: 2px solid #7A5B2E; outline-offset: 3px; }
+.domande p { max-width: 720px; padding-bottom: 20px; font-size: 16px; color: #444A40; }
+
+/* Privacy e supporto */
+.supporto { padding-top: 96px; padding-bottom: 96px; display: flex; flex-direction: column; gap: 32px; }
+.righe { list-style: none; margin: 0; padding: 0; border-top: 1px solid #DAD6CA; }
+.righe li { padding: 20px 0; border-bottom: 1px solid #DAD6CA; display: flex; flex-wrap: wrap; gap: 4px 32px; align-items: baseline; }
+.righe strong { font-weight: 600; min-width: 200px; }
+.righe span { flex: 1 1 280px; font-size: 16px; color: #444A40; }
+
+/* Piè di pagina */
+.fine { border-top: 1px solid #DAD6CA; }
+.fine .dentro { padding-top: 32px; padding-bottom: 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px; color: #555B50; }
+.fine .firma { font-family: "Cormorant Garamond", serif; font-size: 22px; color: #22261F; text-decoration: none; }
+
+/* Pagine di testo: privacy, termini, assistenza, elimina dati */
+.testo { max-width: calc(720px + 2 * var(--lati)); margin: 0 auto; padding: 72px var(--lati) 96px; color: #444A40; }
+.testo h1 { margin: 20px 0 40px; font-size: 52px; line-height: 1.1; color: #22261F; }
+.testo h2 { margin: 40px 0 12px; padding-top: 24px; border-top: 1px solid #DAD6CA; font-size: 30px; font-weight: 600; color: #22261F; }
+.testo h2.lingua { margin-top: 48px; font-size: 40px; font-weight: 500; }
+.testo h3 { margin: 28px 0 6px; font-family: inherit; font-size: 18px; font-weight: 600; color: #22261F; }
+.testo p, .testo ul, .testo ol { margin: 0 0 16px; }
+.testo ul, .testo ol { padding-left: 24px; }
+.testo li { margin-bottom: 6px; }
+.testo strong { font-weight: 600; color: #22261F; }
+.testo .riquadro { margin-bottom: 16px; padding: 20px 24px; background: #FBFAF6; border-radius: 6px; }
+.testo .riquadro > :last-child { margin-bottom: 0; }
+.testo .lingue { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 16px; }
+.testo .aggiornato { margin-top: 40px; font-size: 16px; color: #555B50; }
+
+@media (max-width: 760px) {
+  .app { padding-top: 20px; gap: 14px; font-size: min(38px, 10vw); }
+  .app > img { width: 60px; height: 60px; border-radius: 14px; }
+  .app + .schermate { margin-top: 20px; }
+  .schermate > div { aspect-ratio: auto; gap: 16px; padding: 24px 16px 0; }
+  .schermate img, .segnaposto { width: calc(50% - 8px); height: auto; flex: none; align-self: flex-start; }
+  .segnaposto { border-radius: 20px 20px 0 0; }
+  .apertura { padding-top: 48px; padding-bottom: 72px; }
+  .apertura > div + div { padding-top: 0; }
+  /* 7.4: il titolo più lungo, «Il saldo di domani,», sta su una riga */
+  h1 { font-size: min(76px, calc((100vw - 2 * var(--lati)) / 7.4)); }
+  h2 { font-size: min(36px, 10vw); }
+  .testo h1 { font-size: 42px; }
+  .testo { padding-top: 48px; }
+  .testo h2.lingua { font-size: clamp(30px, 9vw, 40px); }
+  .passi { padding: 72px 0; }
+  .versioni { padding-top: 72px; padding-bottom: 72px; }
+  .supporto { padding-top: 72px; padding-bottom: 72px; }
+}

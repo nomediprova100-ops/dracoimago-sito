@@ -1,78 +1,88 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Invenime (Trovami) — Ritrova l'auto parcheggiata</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invenime (Trovami) – Ritrova l'auto parcheggiata</title>
 <meta name="description" content="Un tocco quando parcheggi, un tocco per tornare all'auto. Senza account, senza storico, senza pubblicità.">
-<link rel="icon" href="../icona-invenime.png">
+<link rel="icon" href="/icona-invenime.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="stile.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/testata.css?v=94bcca92">
+<link rel="stylesheet" href="/stile.css?v=87018261">
+<script src="/menu.js?v=fa67baba" defer></script>
 </head>
 <body>
+<header class="dentro testata">
+<a class="nome" href="/"><img src="/icona-dracoimago.svg" alt="" width="52" height="52">Dracoimago</a>
+<button class="tasto-menu" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i>Menu</button>
+<nav id="menu" aria-label="Principale">
+<a href="#come-funziona">Come funziona</a>
+<a href="#supporto">Privacy e supporto</a>
+<a href="/invenime/en/">English</a>
+<a href="/#app">Tutte le app</a>
+</nav>
+</header>
 <main>
-  <p class="marchio"><a href="/">Dracoimago</a></p>
-  <div class="testata">
-    <img src="../icona-invenime.png" alt="" width="88" height="88">
-    <div>
-      <h1>Invenime</h1>
-      <p class="sottotitolo">in Italia, Trovami</p>
-    </div>
-  </div>
-  <p class="lingue"><a href="#it">Italiano</a> <a href="#en">English</a></p>
+<p class="dentro app"><img src="/icona-invenime.png" alt="" width="72" height="72">Invenime</p>
+<div class="dentro schermate"><div>
+<img src="/invenime/app-salva-it.webp" alt="La schermata per salvare: un grande pulsante bianco su sfondo rosso" width="600" height="1054">
+<img src="/invenime/app-ritrova-it.webp" alt="La schermata per ritrovare l'auto, con la nota «P2, colonna B14» e il pulsante «Portami lì»" width="600" height="1054">
+</div></div>
 
-  <section id="it" lang="it">
-  <p class="apertura">Ricorda una cosa sola: dove hai lasciato l'auto.</p>
-  <div class="schermate">
-    <img src="salva-it.png" alt="La schermata per salvare: un grande pulsante bianco su sfondo rosso" width="540" height="960">
-    <img src="ritrova-it.png" alt="La schermata per ritrovare l'auto, con la nota «P2, colonna B14» e il pulsante «Portami lì»" width="540" height="960">
-  </div>
-  <h2>Come funziona</h2>
-  <ol>
-    <li><strong>Salva.</strong> Tocca il pulsante quando parcheggi. Se vuoi, aggiungi una foto e una nota, come «P2, colonna B14».</li>
-    <li><strong>Ritrova.</strong> Tocca «Portami lì»: si apre Google Maps con il percorso a piedi fino all'auto.</li>
-    <li><strong>Dimentica.</strong> Tocca «Ho ripreso l'auto»: posizione, foto e nota vengono cancellate.</li>
-  </ol>
-  <h2>I tuoi spostamenti restano tuoi</h2>
-  <ul>
-    <li>La posizione viene letta solo quando salvi, mai in background.</li>
-    <li>C'è un solo punto alla volta e nessuno storico.</li>
-    <li>Nessun account, nessuna pubblicità, nessuna statistica di utilizzo.</li>
-    <li>I dati restano sul telefono, finché non decidi tu di condividerli.</li>
-  </ul>
-  <h2>Quando esce</h2>
-  <p>Invenime è in sviluppo per iPhone e Android. Se vuoi provarla in anteprima, <a href="mailto:supporto@dracoimago.it?subject=Vorrei%20provare%20Invenime&amp;body=Ciao%2C%20vorrei%20provare%20Invenime.%20Uso%3A%20iPhone%20%2F%20Android">scrivimi per diventare tester</a>.</p>
-  </section>
+<section class="dentro apertura">
+<div>
+<h1>Una cosa sola,<br><em>la tua auto.</em></h1>
+<p class="nota">In Italia si chiama Trovami.</p>
+</div>
+<div>
+<p>Ricorda una cosa sola: dove hai lasciato l'auto. Un tocco quando parcheggi, un tocco per tornare. Invenime è in sviluppo per iPhone e Android.</p>
+<div class="pulsanti">
+<a href="#come-funziona">Come funziona</a>
+<a href="/invenime/assistenza/">Assistenza</a>
+</div>
+</div>
+</section>
 
-  <section id="en" lang="en">
-  <h2 class="lingua">English</h2>
-  <p class="apertura">It remembers one thing only: where you left your car.</p>
-  <div class="schermate">
-    <img src="salva-en.png" alt="The save screen: a large white button on a red background" width="540" height="960" loading="lazy">
-    <img src="ritrova-en.png" alt="The find screen, with the note “Level 2, pillar B14” and the “Take me there” button" width="540" height="960" loading="lazy">
-  </div>
-  <h2>How it works</h2>
-  <ol>
-    <li><strong>Save.</strong> Tap the button when you park. If you like, add a photo and a note, such as “Level 2, pillar B14”.</li>
-    <li><strong>Find.</strong> Tap “Take me there”: Google Maps opens with walking directions to your car.</li>
-    <li><strong>Forget.</strong> Tap “I have my car”: position, photo and note are deleted.</li>
-  </ol>
-  <h2>Your movements stay yours</h2>
-  <ul>
-    <li>Your position is read only when you save, never in the background.</li>
-    <li>There is one spot at a time and no history.</li>
-    <li>No account, no ads, no usage statistics.</li>
-    <li>Your data stays on your phone until you decide to share it.</li>
-  </ul>
-  <h2>When it comes out</h2>
-  <p>Invenime is in development for iPhone and Android. To try it early, <a href="mailto:supporto@dracoimago.it?subject=I%20would%20like%20to%20try%20Invenime&amp;body=Hello%2C%20I%20would%20like%20to%20try%20Invenime.%20I%20use%3A%20iPhone%20%2F%20Android">write to become a tester</a>.</p>
-  </section>
+<section id="come-funziona" class="passi">
+<div class="dentro">
+<h2>Come funziona</h2>
+<div class="griglia">
+<article>
+<span class="numero" aria-hidden="true">1</span>
+<h3>Salva</h3>
+<p>Tocca il pulsante quando parcheggi. Se vuoi, aggiungi una foto e una nota, come «P2, colonna B14».</p>
+</article>
+<article>
+<span class="numero" aria-hidden="true">2</span>
+<h3>Ritrova</h3>
+<p>Tocca «Portami lì»: si apre Google Maps con il percorso a piedi fino all'auto.</p>
+</article>
+<article>
+<span class="numero" aria-hidden="true">3</span>
+<h3>Dimentica</h3>
+<p>Tocca «Ho ripreso l'auto»: posizione, foto e nota vengono cancellate.</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="supporto" class="dentro supporto">
+<h2>Privacy e supporto</h2>
+<ul class="righe">
+<li><strong>Posizione</strong><span>Viene letta solo quando salvi, mai in background. C'è un solo punto alla volta e nessuno storico.</span></li>
+<li><strong>Nessun account</strong><span>Nessuna pubblicità e nessuna statistica di utilizzo.</span></li>
+<li><strong>I tuoi dati</strong><span>Restano sul telefono, finché non decidi tu di condividerli. <a href="/invenime/privacy/">Leggi la privacy</a></span></li>
+<li><strong>Assistenza</strong><span>Le risposte e i contatti sono nella <a href="/invenime/assistenza/">pagina di assistenza</a>.</span></li>
+</ul>
+</section>
 </main>
-<footer>
-  <nav><a href="privacy/">Privacy</a><a href="assistenza/">Assistenza</a></nav>
-  <p>© 2026 Dracoimago</p>
+<footer class="fine">
+<div class="dentro">
+<a class="firma" href="/">Dracoimago</a>
+<span>dracoimago.it · <a href="mailto:supporto@dracoimago.it">Contatti</a></span>
+</div>
 </footer>
 </body>
 </html>
