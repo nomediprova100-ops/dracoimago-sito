@@ -93,7 +93,7 @@ h2 { font-size: 52px; line-height: 1.1; }
 .testo .aggiornato { margin-top: 40px; font-size: 16px; color: #555B50; }
 
 @media (max-width: 760px) {
-  .app { padding-top: 20px; gap: 14px; font-size: 38px; }
+  .app { padding-top: 20px; gap: 14px; font-size: min(38px, 10vw); }
   .app > img { width: 60px; height: 60px; border-radius: 14px; }
   .app + .schermate { margin-top: 20px; }
   .schermate > div { aspect-ratio: auto; gap: 16px; padding: 24px 16px 0; }
@@ -101,8 +101,10 @@ h2 { font-size: 52px; line-height: 1.1; }
   .segnaposto { border-radius: 20px 20px 0 0; }
   .apertura { padding-top: 48px; padding-bottom: 72px; }
   .apertura > div + div { padding-top: 0; }
-  h1 { font-size: clamp(46px, 14vw, 76px); }
-  h2, .testo h1 { font-size: 42px; }
+  /* 7.4: il titolo più lungo, «Il saldo di domani,», sta su una riga */
+  h1 { font-size: min(76px, calc((100vw - 2 * var(--lati)) / 7.4)); }
+  h2 { font-size: min(36px, 10vw); }
+  .testo h1 { font-size: 42px; }
   .testo { padding-top: 48px; }
   .testo h2.lingua { font-size: clamp(30px, 9vw, 40px); }
   .passi { padding: 72px 0; }
