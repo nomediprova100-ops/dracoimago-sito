@@ -9,22 +9,12 @@ body {
   font-family: "Source Serif 4", Georgia, serif;
   font-size: 18px;
   line-height: 1.6;
-  --lati: clamp(20px, 5vw, 40px);
 }
 a { color: #7A5B2E; }
 a:hover { color: #5C431F; }
 a:focus-visible { outline: 2px solid #7A5B2E; outline-offset: 3px; }
 h1, h2, h3 { margin: 0; font-family: "Cormorant Garamond", Georgia, serif; font-weight: 500; overflow-wrap: break-word; }
 p { margin: 0; }
-.dentro { max-width: 1280px; margin: 0 auto; padding-left: var(--lati); padding-right: var(--lati); }
-
-/* Testata */
-.testata { padding-top: 28px; padding-bottom: 28px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center; border-bottom: 1px solid #DAD6CA; }
-.nome { display: inline-flex; align-items: center; gap: 14px; font-family: "Cormorant Garamond", serif; font-size: 30px; font-weight: 500; line-height: 1.2; letter-spacing: 0.12em; color: #22261F; text-decoration: none; }
-.nome img { display: block; border-radius: 12px; }
-.testata nav { display: flex; flex-wrap: wrap; gap: 6px 28px; font-size: 16px; }
-.testata nav a { text-decoration: none; }
-.testata nav a[aria-current] { color: #22261F; }
 
 /* Schermate dell'app, nello spazio che nella home ha la foto */
 .schermate { margin-top: 32px; }
