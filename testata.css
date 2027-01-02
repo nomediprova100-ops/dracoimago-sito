@@ -14,6 +14,9 @@
   .gruppo .titolo { display: none; }
 }
 
+@keyframes velo { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .velo { animation: none !important; } }
+
 /* Senza JavaScript il pulsante non compare e le voci restano in vista */
 @media (max-width: 920px) and (scripting: enabled) {
   .testata { flex-wrap: nowrap; padding-top: 12px; padding-bottom: 12px; }
@@ -27,6 +30,9 @@
   .tasto-menu[aria-expanded="true"] i::after { transform: rotate(-45deg); }
   .testata nav { display: none; }
   .testata nav.aperto { position: absolute; z-index: 10; top: 100%; left: 0; right: 0; display: block; padding: 4px var(--lati) 12px; background: #F4F2EC; border-bottom: 1px solid #DAD6CA; box-shadow: 0 16px 24px rgba(34, 38, 31, .10); }
+  /* A menu aperto la pagina dietro si scurisce; toccandola il menu si chiude */
+  .menu-aperto .testata { z-index: 10; background: #F4F2EC; }
+  .menu-aperto .velo { position: fixed; z-index: 9; inset: 0; background: rgba(34, 38, 31, .55); cursor: pointer; touch-action: none; -webkit-tap-highlight-color: transparent; animation: velo .18s ease-out; }
   .testata nav.aperto a { display: flex; align-items: center; min-height: 52px; font-size: 18px; }
   .testata nav.aperto a + a { border-top: 1px solid #DAD6CA; }
   .testata nav.aperto .gruppo { display: block; }

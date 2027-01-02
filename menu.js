@@ -3,7 +3,12 @@
   var tasto = document.querySelector('.tasto-menu');
   var menu = document.getElementById('menu');
   if (!tasto || !menu) return;
+  var velo = document.createElement('div');
+  velo.className = 'velo';
+  velo.addEventListener('click', function () { imposta(false); });
+  document.body.appendChild(velo);
   function imposta(aperto) {
+    document.documentElement.classList.toggle('menu-aperto', aperto);
     menu.classList.toggle('aperto', aperto);
     tasto.setAttribute('aria-expanded', aperto);
   }
